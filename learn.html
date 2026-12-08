@@ -80,6 +80,21 @@
   footer .legal{color:rgba(255,255,255,.38)}
   footer .social{display:flex;gap:18px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:14px}
   footer .social a:hover{color:var(--teal-light)}
+
+  .watch{background:var(--white)}
+  .watch .player{max-width:900px;border-radius:18px;overflow:hidden;background:var(--ink);box-shadow:0 24px 60px -30px rgba(14,32,51,.35)}
+  .watch video{width:100%;display:block;aspect-ratio:16/9;background:var(--ink)}
+  .watch .now{max-width:900px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px}
+  .watch .now .t{font-family:var(--serif);font-size:20px;font-weight:500}
+  .watch .now .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:600}
+  .watch .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;margin-top:26px}
+  .watch .th{border:1.5px solid var(--line);border-radius:12px;overflow:hidden;background:var(--cream);cursor:pointer;padding:0;text-align:left;font-family:var(--sans);transition:transform .25s,border-color .25s}
+  .watch .th:hover{transform:translateY(-3px);border-color:var(--teal)}
+  .watch .th.on{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal-tint)}
+  .watch .th img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .watch .th .l{padding:9px 12px 3px;font-size:12px;font-weight:600;color:var(--ink);line-height:1.35;display:block}
+  .watch .th .d{padding:0 12px 10px;font-size:10.5px;color:var(--grey);display:block}
+
 </style>
 </head>
 <body>
@@ -192,6 +207,39 @@
   </div>
 </section>
 
+<section class="watch" id="watch">
+  <h2>Watch: conditions &amp; procedures, <em>in motion</em></h2>
+  <p class="sub">Short 3D animations that show what is actually happening in your spine, and how the least invasive procedures address it. Presented by Praesidio Health; clinical content from the network's practices.</p>
+  <div class="player">
+    <video id="wVid" controls preload="none" poster="/videos/herniated-disc.jpg" src="/videos/herniated-disc.mp4"></video>
+  </div>
+  <div class="now"><span class="t" id="wTitle">Lumbar Herniated Disc</span><span class="k" id="wKind">Condition</span></div>
+  <div class="thumbs" id="wThumbs">
+    <button class="th on" data-v="herniated-disc" data-t="Lumbar Herniated Disc" data-k="Condition"><img src="/videos/herniated-disc.jpg" alt="" loading="lazy"><span class="l">Lumbar Herniated Disc</span><span class="d">0:28 &#183; Condition</span></button>
+    <button class="th" data-v="spinal-stenosis" data-t="Spinal Stenosis" data-k="Condition"><img src="/videos/spinal-stenosis.jpg" alt="" loading="lazy"><span class="l">Spinal Stenosis</span><span class="d">0:48 &#183; Condition</span></button>
+    <button class="th" data-v="lateral-stenosis" data-t="Lumbar Lateral Stenosis" data-k="Condition"><img src="/videos/lateral-stenosis.jpg" alt="" loading="lazy"><span class="l">Lumbar Lateral Stenosis</span><span class="d">0:46 &#183; Condition</span></button>
+    <button class="th" data-v="facet-joint-syndrome" data-t="Facet Joint Syndrome" data-k="Condition"><img src="/videos/facet-joint-syndrome.jpg" alt="" loading="lazy"><span class="l">Facet Joint Syndrome</span><span class="d">0:54 &#183; Condition</span></button>
+    <button class="th" data-v="endoscopic-discectomy" data-t="Endoscopic Discectomy" data-k="Procedure"><img src="/videos/endoscopic-discectomy.jpg" alt="" loading="lazy"><span class="l">Endoscopic Discectomy</span><span class="d">0:46 &#183; Procedure</span></button>
+    <button class="th" data-v="endoscopic-laminotomy" data-t="Endoscopic Laminotomy" data-k="Procedure"><img src="/videos/endoscopic-laminotomy.jpg" alt="" loading="lazy"><span class="l">Endoscopic Laminotomy</span><span class="d">1:26 &#183; Procedure</span></button>
+    <button class="th" data-v="endoscopic-rhizotomy" data-t="Endoscopic Rhizotomy" data-k="Procedure"><img src="/videos/endoscopic-rhizotomy.jpg" alt="" loading="lazy"><span class="l">Endoscopic Rhizotomy</span><span class="d">1:28 &#183; Procedure</span></button>
+  </div>
+</section>
+
+<script>
+  (function(){
+    var vid=document.getElementById('wVid'), ti=document.getElementById('wTitle'), ki=document.getElementById('wKind');
+    document.getElementById('wThumbs').addEventListener('click', function(e){
+      var b=e.target.closest('.th'); if(!b) return;
+      document.querySelectorAll('.watch .th').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      vid.src='/videos/'+b.dataset.v+'.mp4'; vid.poster='/videos/'+b.dataset.v+'.jpg';
+      ti.textContent=b.dataset.t; ki.textContent=b.dataset.k;
+      vid.play();
+      document.querySelector('.watch .player').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  })();
+</script>
+
 <section class="treat">
   <h2>Prevention, <em>our first word</em></h2>
   <p class="sub">The least invasive treatment of all is the problem you never develop. Education on staying ahead of injury and chronic disease — and where newer tools fit in. Every topic below is a conversation to have with a physician, not a substitute for one.</p>
@@ -237,7 +285,7 @@
   <a class="btn" href="/#find-care">Find a Doctor</a>
 </div>
 
-<p class="note">The content on this page is for general educational purposes only and is not medical advice. It does not create a physician–patient relationship. Always consult a licensed physician about your specific condition. If you are experiencing a medical emergency, call 911 or go to the nearest emergency room — do not rely on this website. In-depth condition and treatment guides are provided by Atlantic Spine Center, an independently owned member of the Praesidio Health network.</p>
+<p class="note">The content on this page is for general educational purposes only and is not medical advice. It does not create a physician–patient relationship. Always consult a licensed physician about your specific condition. If you are experiencing a medical emergency, call 911 or go to the nearest emergency room — do not rely on this website. In-depth condition and treatment guides are provided by Atlantic Spine Center, an independently owned member of the Praesidio Health network. Animations are presented by Praesidio Health for general education.</p>
 
 <footer>
   <div class="row">
