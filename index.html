@@ -159,109 +159,137 @@
 </nav>
 
 <header class="hero">
-  <div class="scene" aria-hidden="true"><svg viewBox="0 0 560 440" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated illustration of a doctor and patient walking a rising path toward the sun">
+  <div class="scene" aria-hidden="true"><svg viewBox="0 0 560 440" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized illustration of a doctor and patient walking a path through rolling hills toward the sun">
       <style>
         @keyframes hzSun{to{transform:scale(1.05)}}
-        @keyframes hzHalo{to{transform:scale(1.12)}}
         @keyframes hzBob{to{transform:translateY(-4px)}}
         @keyframes hzSwayA{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
         @keyframes hzSwayF{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
         @keyframes hzDrift{to{transform:translate(26px,-5px)}}
         @keyframes hzCloud{to{transform:translateX(34px)}}
         @keyframes hzFlap{to{transform:scaleY(.45)}}
-        @keyframes hzSwing{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+        @keyframes hzSwing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
         .hzSun{animation:hzSun 6s ease-in-out infinite alternate;transform-origin:420px 120px}
-        .hzHalo{animation:hzHalo 6s ease-in-out infinite alternate;transform-origin:420px 120px}
         .hzC1{animation:hzCloud 14s ease-in-out infinite alternate}
         .hzC2{animation:hzCloud 18s ease-in-out -7s infinite alternate}
         .hzWalk{animation:hzBob 2.2s ease-in-out infinite alternate}
-        .hzArmA{animation:hzSwing 2.2s ease-in-out infinite alternate;transform-origin:250px 266px}
-        .hzArmB{animation:hzSwing 2.2s ease-in-out -2.2s infinite alternate;transform-origin:288px 256px}
-        .hzT1{animation:hzSwayA 4.5s ease-in-out infinite alternate;transform-origin:90px 334px}
-        .hzT2{animation:hzSwayA 5.2s ease-in-out -2s infinite alternate;transform-origin:480px 262px}
-        .hzFl{animation:hzSwayF 3.4s ease-in-out infinite alternate;transform-origin:342px 396px}
+        .hzArmB{animation:hzSwing 2.2s ease-in-out -2.2s infinite alternate;transform-origin:287px 252px}
+        .hzT1{animation:hzSwayA 5s ease-in-out infinite alternate;transform-origin:87px 340px}
+        .hzT2{animation:hzSwayA 4.4s ease-in-out -2s infinite alternate;transform-origin:498px 294px}
+        .hzFl{animation:hzSwayF 3.4s ease-in-out infinite alternate;transform-origin:346px 398px}
         .hzB{animation:hzDrift 9s ease-in-out infinite alternate}
-        .hzW1{animation:hzFlap .62s ease-in-out infinite alternate;transform-origin:128px 110px}
-        .hzW2{animation:hzFlap .7s ease-in-out -.2s infinite alternate;transform-origin:149px 122px}
-        .hzW3{animation:hzFlap .66s ease-in-out -.4s infinite alternate;transform-origin:187px 90px}
+        .hzW1{animation:hzFlap .62s ease-in-out infinite alternate;transform-origin:135px 104px}
+        .hzW2{animation:hzFlap .7s ease-in-out -.2s infinite alternate;transform-origin:154px 116px}
+        .hzW3{animation:hzFlap .66s ease-in-out -.4s infinite alternate;transform-origin:192px 88px}
         @keyframes hzDraw{to{stroke-dashoffset:0}}
-        .hzDraw{stroke-dasharray:640;stroke-dashoffset:640;animation:hzDraw 1.6s .4s cubic-bezier(.4,0,.2,1) forwards}
-        .hzTrav{offset-path:path('M30 344 C180 372 300 240 530 268');animation:hzTrav 7s linear 1.8s infinite;opacity:0;animation-fill-mode:forwards}
+        .hzDraw{stroke-dasharray:660;stroke-dashoffset:660;animation:hzDraw 1.6s .4s cubic-bezier(.4,0,.2,1) forwards}
+        .hzTrav{offset-path:path('M30 352 C180 380 300 250 530 276');animation:hzTrav 7s linear 1.8s infinite;opacity:0;animation-fill-mode:forwards}
         @keyframes hzTrav{0%{opacity:1;offset-distance:0%}to{opacity:1;offset-distance:100%}}
       </style>
       <rect width="560" height="440" fill="#DCEBE7"/>
-      <g class="hzC1" fill="#FFFFFF" opacity=".6">
-        <circle cx="104" cy="86" r="16"/><circle cx="128" cy="78" r="21"/><circle cx="152" cy="88" r="14"/><rect x="92" y="84" width="72" height="16" rx="8"/>
-      </g>
-      <g class="hzC2" fill="#FFFFFF" opacity=".45">
-        <circle cx="298" cy="58" r="11"/><circle cx="315" cy="52" r="14"/><circle cx="332" cy="60" r="10"/><rect x="290" y="56" width="52" height="12" rx="6"/>
-      </g>
-      <circle class="hzHalo" cx="420" cy="120" r="78" fill="#C2A369" opacity=".18"/>
-      <circle class="hzSun" cx="420" cy="120" r="58" fill="#C2A369"/>
-      <path d="M0 302 C90 268 180 290 290 264 C390 242 480 254 560 230 L560 440 L0 440 Z" fill="#A8D5CC"/>
-      <path d="M0 330 C120 290 200 320 320 292 C420 269 500 280 560 258 L560 440 L0 440 Z" fill="#2C8C7D"/>
-      <path d="M0 372 C140 340 260 366 380 340 C470 321 520 330 560 316 L560 440 L0 440 Z" fill="#1F6B60"/>
-      <path class="hzDraw" d="M30 344 C180 372 300 240 530 268" fill="none" stroke="#FDFBF7" stroke-width="10" stroke-linecap="round"/>
-      <circle class="hzTrav" r="6" fill="#C2A369"/>
-      <g class="hzT1">
-        <rect x="86" y="300" width="8" height="34" rx="3" fill="#16304A"/>
-        <circle cx="76" cy="294" r="16" fill="#5BC0AF"/><circle cx="104" cy="295" r="15" fill="#5BC0AF"/><circle cx="90" cy="280" r="23" fill="#5BC0AF"/>
-        <circle cx="98" cy="272" r="10" fill="#BFE3DC" opacity=".8"/>
-      </g>
-      <g class="hzT2">
-        <rect x="477" y="238" width="6" height="26" rx="3" fill="#16304A"/>
-        <circle cx="470" cy="232" r="12" fill="#5BC0AF"/><circle cx="491" cy="233" r="11" fill="#5BC0AF"/><circle cx="480" cy="221" r="17" fill="#5BC0AF"/>
-        <circle cx="486" cy="215" r="7" fill="#BFE3DC" opacity=".8"/>
-      </g>
-      <circle cx="190" cy="394" r="11" fill="#17564D"/><circle cx="206" cy="399" r="14" fill="#17564D"/><circle cx="221" cy="394" r="10" fill="#17564D"/>
-      <g class="hzFl">
-        <path d="M334 396 V380 M342 398 V376 M350 396 V382" stroke="#16304A" stroke-width="2.5" stroke-linecap="round"/>
-        <circle cx="334" cy="377" r="4" fill="#C2A369"/><circle cx="342" cy="373" r="4.5" fill="#FDFBF7"/><circle cx="350" cy="379" r="4" fill="#5BC0AF"/>
-      </g>
-      <g class="hzWalk">
-        <ellipse cx="240" cy="328" rx="19" ry="4.5" fill="#0E2033" opacity=".12"/>
-        <rect x="229" y="298" width="7" height="26" rx="3.5" fill="#16304A"/>
-        <rect x="228" y="320" width="11" height="5" rx="2.5" fill="#16304A"/>
-        <rect x="243" y="300" width="7" height="24" rx="3.5" fill="#0E2033"/>
-        <rect x="242" y="320" width="12" height="5" rx="2.5" fill="#0E2033"/>
-        <rect x="225" y="264" width="7" height="25" rx="3.5" fill="#E7E1D6"/>
-        <path d="M240 252 C232 252 227 256 226 263 L223 300 C223 304 226 306 230 306 L250 306 C254 306 257 304 257 300 L254 263 C253 256 248 252 240 252 Z" fill="#F7F4EF"/>
-        <path d="M239 258 L237 304" stroke="#DCEBE7" stroke-width="2"/>
-        <path d="M233 253 L239 261 L239 253 Z" fill="#DCEBE7"/>
-        <path d="M247 253 L240 261 L245 253 Z" fill="#E7E1D6"/>
-        <path d="M233 257 C233 270 240 272 241 276" fill="none" stroke="#16304A" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="241" cy="279" r="3" fill="#2C8C7D"/>
-        <rect x="236.5" y="243" width="7" height="8" rx="2.5" fill="#EFE6D6"/>
-        <circle cx="240" cy="237" r="9.5" fill="#EFE6D6"/>
-        <path d="M230.5 236 a9.5 9.5 0 0 1 19 0 q-4.5 -5.5 -9.5 -5.5 t-9.5 5.5 Z" fill="#16304A"/>
-        <g class="hzArmA">
-          <rect x="247" y="264" width="7" height="27" rx="3.5" fill="#F7F4EF"/>
-          <circle cx="250.5" cy="292" r="3.2" fill="#EFE6D6"/>
-        </g>
-        <ellipse cx="284" cy="318" rx="17" ry="4" fill="#0E2033" opacity=".12"/>
-        <rect x="274" y="288" width="7" height="26" rx="3.5" fill="#16304A"/>
-        <rect x="273" y="310" width="11" height="5" rx="2.5" fill="#16304A"/>
-        <rect x="287" y="290" width="7" height="24" rx="3.5" fill="#0E2033"/>
-        <rect x="286" y="310" width="12" height="5" rx="2.5" fill="#0E2033"/>
-        <rect x="269" y="254" width="7" height="24" rx="3.5" fill="#1F6B60"/>
-        <path d="M284 244 C277 244 272 248 271 255 L269 290 C269 294 272 296 276 296 L292 296 C296 296 299 294 299 290 L297 255 C296 248 291 244 284 244 Z" fill="#2C8C7D"/>
-        <path d="M284 246 L281 253 L287 253 Z" fill="#1F6B60"/>
-        <path d="M277 251 C285 262 291 272 295 281" fill="none" stroke="#16304A" stroke-width="2"/>
-        <rect x="291" y="281" width="11" height="9" rx="3" fill="#C2A369"/>
-        <rect x="280.5" y="235" width="7" height="8" rx="2.5" fill="#EFE6D6"/>
-        <circle cx="284" cy="229" r="9.5" fill="#EFE6D6"/>
-        <path d="M274.5 228 a9.5 9.5 0 0 1 19 0 q-4.5 -5.5 -9.5 -5.5 t-9.5 5.5 Z" fill="#0E2033"/>
-        <circle cx="293.5" cy="221.5" r="4.2" fill="#0E2033"/>
-        <g class="hzArmB">
-          <rect x="285" y="254" width="7" height="26" rx="3.5" fill="#2C8C7D"/>
-          <circle cx="288.5" cy="281" r="3.2" fill="#EFE6D6"/>
-        </g>
-      </g>
-      <g class="hzB" stroke="#16304A" stroke-width="3" fill="none" stroke-linecap="round">
-        <path class="hzW1" d="M120 110 q8 -9 16 0"/>
-        <path class="hzW2" d="M142 122 q7 -8 14 0"/>
-        <path class="hzW3" d="M180 90 q7 -8 14 0"/>
-      </g>
+
+  <!-- SUN: concentric Mary Blair sun with triangle rays -->
+  <g id="sun" class="hzSun">
+    <g fill="#C2A369">
+      <path d="M420 34 l8 22 h-16 Z"/><path d="M420 206 l8 -22 h-16 Z"/>
+      <path d="M334 120 l22 -8 v16 Z"/><path d="M506 120 l-22 -8 v16 Z"/>
+      <path d="M360 60 l21 9 -11 11 Z"/><path d="M480 180 l-21 -9 11 -11 Z"/>
+      <path d="M480 60 l-9 21 -11 -11 Z"/><path d="M360 180 l9 -21 11 11 Z"/>
+    </g>
+    <circle cx="420" cy="120" r="52" fill="#C2A369"/>
+    <circle cx="420" cy="120" r="40" fill="#FDFBF7"/>
+    <circle cx="420" cy="120" r="27" fill="#C2A369"/>
+    <circle cx="420" cy="120" r="14" fill="#FDFBF7"/>
+    <circle cx="420" cy="120" r="6" fill="#C2A369"/>
+  </g>
+
+  <!-- scalloped clouds -->
+  <g fill="#FDFBF7">
+    <path class="hzC1" d="M90 70 a14 14 0 0 1 28 0 a12 12 0 0 1 24 0 a10 10 0 0 1 20 0 h-72 Z"/>
+    <path class="hzC2" d="M250 42 a10 10 0 0 1 20 0 a9 9 0 0 1 18 0 a8 8 0 0 1 16 0 h-54 Z"/>
+  </g>
+
+  <!-- hills -->
+  <path d="M0 268 C120 232 260 268 400 240 C480 226 530 236 560 226 L560 440 L0 440 Z" fill="#A8D5CC"/>
+  <g fill="#FDFBF7" opacity=".55">
+    <circle cx="60" cy="280" r="4"/><circle cx="110" cy="268" r="4"/><circle cx="165" cy="278" r="4"/><circle cx="220" cy="262" r="4"/><circle cx="275" cy="270" r="4"/><circle cx="330" cy="256" r="4"/><circle cx="385" cy="258" r="4"/><circle cx="440" cy="246" r="4"/><circle cx="495" cy="248" r="4"/>
+  </g>
+
+  <!-- stylized clinic village on back hill -->
+  <g id="village">
+    <rect x="452" y="196" width="46" height="44" rx="3" fill="#FDFBF7"/>
+    <path d="M448 200 L475 178 L502 200 Z" fill="#1F6B60"/>
+    <rect x="465" y="216" width="9" height="24" rx="4.5" fill="#2C8C7D"/>
+    <rect x="481" y="214" width="8" height="10" rx="4" fill="#C2A369"/>
+    <rect x="459" y="214" width="8" height="10" rx="4" fill="#C2A369"/>
+    <line x1="475" y1="178" x2="475" y2="164" stroke="#0E2033" stroke-width="2.5"/>
+    <path d="M475 164 h14 l-4 5 4 5 h-14 Z" fill="#C2A369"/>
+  </g>
+
+  <path d="M0 316 C140 284 300 322 560 282 L560 440 L0 440 Z" fill="#2C8C7D"/>
+  <path d="M0 326 C140 294 300 332 560 292" fill="none" stroke="#5BC0AF" stroke-width="3" stroke-dasharray="1 14" stroke-linecap="round"/>
+
+  <path d="M0 376 C150 344 300 372 560 330 L560 440 L0 440 Z" fill="#1F6B60"/>
+
+  <!-- path + dot -->
+  <path class="hzDraw" d="M30 352 C180 380 300 250 530 276" fill="none" stroke="#FDFBF7" stroke-width="10" stroke-linecap="round"/>
+  <circle class="hzTrav" r="6" fill="#C2A369"/>
+
+  <!-- MB tall triangle tree left -->
+  <g id="treeL" class="hzT1">
+    <rect x="84" y="296" width="6" height="44" fill="#0E2033"/>
+    <path d="M87 180 L113 250 H61 Z" fill="#5BC0AF"/>
+    <path d="M87 216 L117 292 H57 Z" fill="#2C8C7D"/>
+  </g>
+
+  <!-- ball-stack tree right -->
+  <g id="treeR" class="hzT2">
+    <rect x="496" y="268" width="5" height="26" fill="#0E2033"/>
+    <circle cx="498" cy="262" r="15" fill="#5BC0AF"/>
+    <circle cx="498" cy="240" r="11" fill="#2C8C7D"/>
+    <circle cx="498" cy="223" r="7" fill="#5BC0AF"/>
+    <circle cx="498" cy="211" r="4" fill="#C2A369"/>
+  </g>
+
+  <!-- lollipop flowers -->
+  <g id="flowers" class="hzFl">
+    <g><line x1="346" y1="396" x2="346" y2="372" stroke="#0E2033" stroke-width="2.5"/><circle cx="346" cy="366" r="8" fill="#C2A369"/><circle cx="346" cy="366" r="3.5" fill="#0E2033"/></g>
+    <g><line x1="366" y1="400" x2="366" y2="380" stroke="#0E2033" stroke-width="2.5"/><circle cx="366" cy="374" r="6" fill="#FDFBF7"/><circle cx="366" cy="374" r="2.5" fill="#C2A369"/></g>
+    <g><line x1="326" y1="398" x2="326" y2="382" stroke="#0E2033" stroke-width="2.5"/><circle cx="326" cy="377" r="5" fill="#5BC0AF"/><circle cx="326" cy="377" r="2" fill="#0E2033"/></g>
+  </g>
+
+  <!-- bushes -->
+  <g fill="#17564D">
+    <path d="M176 400 a22 22 0 0 1 44 0 Z"/>
+    <path d="M208 402 a16 16 0 0 1 32 0 Z"/>
+  </g>
+  <g fill="#5BC0AF"><circle cx="190" cy="390" r="2.5"/><circle cx="206" cy="386" r="2.5"/><circle cx="222" cy="394" r="2.5"/></g>
+
+  <!-- FIGURES: Mary Blair doctor + patient walking -->
+  <g id="pair" class="hzWalk">
+    <ellipse cx="243" cy="330" rx="20" ry="4" fill="#0E2033" opacity=".14"/>
+    <path d="M241 252 C249 252 255 262 258 300 C259 306 255 308 250 308 L232 308 C227 308 223 306 224 300 C227 262 233 252 241 252 Z" fill="#FDFBF7"/>
+    <rect x="229" y="306" width="7" height="18" rx="3.5" fill="#0E2033"/>
+    <rect x="245" y="306" width="7" height="16" rx="3.5" fill="#0E2033"/>
+    <circle cx="241" cy="240" r="11" fill="#C2A369"/>
+    <path d="M230 238 a11 11 0 0 1 22 0 q-5.5-6-11-6 t-11 6 Z" fill="#0E2033"/>
+    <circle cx="245" cy="241" r="1.6" fill="#0E2033"/>
+    <path d="M236 266 l-6 18" stroke="#C2A369" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="289" cy="322" rx="19" ry="4" fill="#0E2033" opacity=".14"/>
+    <path d="M287 240 C296 240 302 252 305 292 C306 298 302 300 297 300 L277 300 C272 300 268 298 269 292 C272 252 278 240 287 240 Z" fill="#2C8C7D"/>
+    <path d="M287 243 l-3.5 7 h7 Z" fill="#FDFBF7"/>
+    <rect x="275" y="298" width="7" height="18" rx="3.5" fill="#0E2033"/>
+    <rect x="291" y="298" width="7" height="16" rx="3.5" fill="#0E2033"/>
+    <circle cx="287" cy="228" r="11" fill="#C2A369"/>
+    <path d="M276 226 a11 11 0 0 1 22 0 q-5.5-6-11-6 t-11 6 Z" fill="#16304A"/>
+    <circle cx="291" cy="229" r="1.6" fill="#0E2033"/>
+    <g class="hzArmB"><path d="M287 252 l12 24" stroke="#2C8C7D" stroke-width="5" stroke-linecap="round"/><rect x="294" y="274" width="13" height="10" rx="2.5" fill="#C2A369"/><rect x="299" y="277" width="3" height="4" rx="1" fill="#FDFBF7"/></g>
+  </g>
+
+  <!-- birds -->
+  <g class="hzB" stroke="#0E2033" stroke-width="2.6" fill="none" stroke-linecap="round">
+    <path class="hzW1" d="M128 104 q7 -8 14 0"/><path class="hzW2" d="M148 116 q6 -7 12 0"/><path class="hzW3" d="M186 88 q6 -7 12 0"/>
+  </g>
     </svg></div>
   <div class="scrim" aria-hidden="true"></div>
   <div class="copy">
