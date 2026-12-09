@@ -159,138 +159,212 @@
 </nav>
 
 <header class="hero">
-  <div class="scene" aria-hidden="true"><svg viewBox="0 0 560 440" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stylized illustration of a doctor and patient walking a path through rolling hills toward the sun">
-      <style>
-        @keyframes hzSun{to{transform:scale(1.05)}}
-        @keyframes hzBob{to{transform:translateY(-4px)}}
-        @keyframes hzSwayA{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
-        @keyframes hzSwayF{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
-        @keyframes hzDrift{to{transform:translate(26px,-5px)}}
-        @keyframes hzCloud{to{transform:translateX(34px)}}
-        @keyframes hzFlap{to{transform:scaleY(.45)}}
-        @keyframes hzSwing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
-        .hzSun{animation:hzSun 6s ease-in-out infinite alternate;transform-origin:420px 120px}
-        .hzC1{animation:hzCloud 14s ease-in-out infinite alternate}
-        .hzC2{animation:hzCloud 18s ease-in-out -7s infinite alternate}
-        .hzWalk{animation:hzBob 2.2s ease-in-out infinite alternate}
-        .hzArmB{animation:hzSwing 2.2s ease-in-out -2.2s infinite alternate;transform-origin:287px 252px}
-        .hzT1{animation:hzSwayA 5s ease-in-out infinite alternate;transform-origin:87px 340px}
-        .hzT2{animation:hzSwayA 4.4s ease-in-out -2s infinite alternate;transform-origin:498px 294px}
-        .hzFl{animation:hzSwayF 3.4s ease-in-out infinite alternate;transform-origin:346px 398px}
-        .hzB{animation:hzDrift 9s ease-in-out infinite alternate}
-        .hzW1{animation:hzFlap .62s ease-in-out infinite alternate;transform-origin:135px 104px}
-        .hzW2{animation:hzFlap .7s ease-in-out -.2s infinite alternate;transform-origin:154px 116px}
-        .hzW3{animation:hzFlap .66s ease-in-out -.4s infinite alternate;transform-origin:192px 88px}
-        @keyframes hzDraw{to{stroke-dashoffset:0}}
-        .hzDraw{stroke-dasharray:660;stroke-dashoffset:660;animation:hzDraw 1.6s .4s cubic-bezier(.4,0,.2,1) forwards}
-        .hzTrav{offset-path:path('M30 352 C180 380 300 250 530 276');animation:hzTrav 7s linear 1.8s infinite;opacity:0;animation-fill-mode:forwards}
-        @keyframes hzTrav{0%{opacity:1;offset-distance:0%}to{opacity:1;offset-distance:100%}}
-      </style>
-      <rect width="560" height="440" fill="#DCEBE7"/>
+  <div class="scene" aria-hidden="true"><svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a doctor and patient walking through rolling hills toward a clinic under a golden sun">
+<style>
+@keyframes hzSun{to{transform:scale(1.03)}}
+@keyframes hzCloud{to{transform:translateX(30px)}}
+@keyframes hzBob{to{transform:translateY(-2.5px)}}
+@keyframes hzLeaf{to{transform:translate(7px,12px) rotate(16deg)}}
+@keyframes hzWave{from{transform:rotate(-8deg)}to{transform:rotate(7deg)}}
+@keyframes hzTail{from{transform:rotate(-14deg)}to{transform:rotate(10deg)}}
+@keyframes hzFlap{to{transform:scaleY(.5)}}
+@keyframes hzDraw{to{stroke-dashoffset:0}}
+@keyframes hzTrav{0%{opacity:1;offset-distance:0%}to{opacity:1;offset-distance:100%}}
+.hzSun{animation:hzSun 7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 50%}
+.hzC1{animation:hzCloud 16s ease-in-out infinite alternate}
+.hzC2{animation:hzCloud 20s ease-in-out -8s infinite alternate}
+.hzC3{animation:hzCloud 18s ease-in-out -4s infinite alternate}
+.hzWalk{animation:hzBob 2.4s ease-in-out infinite alternate}
+.hzWalk2{animation:hzBob 2.4s ease-in-out -1.2s infinite alternate}
+.hzLf1{animation:hzLeaf 4s ease-in-out infinite alternate}
+.hzLf2{animation:hzLeaf 5s ease-in-out -2s infinite alternate}
+.hzLf3{animation:hzLeaf 4.6s ease-in-out -1s infinite alternate}
+.hzLf4{animation:hzLeaf 5.4s ease-in-out -3s infinite alternate}
+.hzLf5{animation:hzLeaf 4.2s ease-in-out -2.6s infinite alternate}
+.hzWave{animation:hzWave 1.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:10% 95%}
+.hzTail{animation:hzTail .8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:95% 90%}
+.hzW1{animation:hzFlap .62s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.hzW2{animation:hzFlap .7s ease-in-out -.2s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.hzW3{animation:hzFlap .66s ease-in-out -.4s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.hzDraw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:hzDraw 2.2s .3s cubic-bezier(.4,0,.2,1) forwards}
+.hzTrav{offset-path:path('M40 470 C360 496 620 420 760 428 C980 440 1200 398 1410 404');animation:hzTrav 11s linear 2.4s infinite;opacity:0;animation-fill-mode:forwards}
+</style>
+<rect width="1440" height="520" fill="#DCEBE7"/>
 
-  <!-- SUN: concentric Mary Blair sun with triangle rays -->
-  <g id="sun" class="hzSun">
-    <g fill="#C2A369">
-      <path d="M420 34 l8 22 h-16 Z"/><path d="M420 206 l8 -22 h-16 Z"/>
-      <path d="M334 120 l22 -8 v16 Z"/><path d="M506 120 l-22 -8 v16 Z"/>
-      <path d="M360 60 l21 9 -11 11 Z"/><path d="M480 180 l-21 -9 11 -11 Z"/>
-      <path d="M480 60 l-9 21 -11 -11 Z"/><path d="M360 180 l9 -21 11 11 Z"/>
-    </g>
-    <circle cx="420" cy="120" r="52" fill="#C2A369"/>
-    <circle cx="420" cy="120" r="40" fill="#FDFBF7"/>
-    <circle cx="420" cy="120" r="27" fill="#C2A369"/>
-    <circle cx="420" cy="120" r="14" fill="#FDFBF7"/>
-    <circle cx="420" cy="120" r="6" fill="#C2A369"/>
+<!-- big sun -->
+<g class="hzSun">
+  <circle cx="1270" cy="30" r="215" fill="#EBD8B2" stroke="#0E2033" stroke-width="2.5"/>
+  <circle cx="1270" cy="30" r="160" fill="none" stroke="#C2A369" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+</g>
+
+<!-- leaves drifting -->
+<g class="hzLf1" transform="translate(350,120)"><ellipse cx="0" cy="0" rx="4" ry="8" fill="#C2A369" stroke="#0E2033" stroke-width="1.3" transform="rotate(30)"/><line x1="-2" y1="4" x2="3" y2="-6" stroke="#0E2033" stroke-width="1.1"/></g>
+<g class="hzLf2" transform="translate(480,205)"><ellipse cx="0" cy="0" rx="4" ry="8" fill="#5BC0AF" stroke="#0E2033" stroke-width="1.3" transform="rotate(30)"/><line x1="-2" y1="4" x2="3" y2="-6" stroke="#0E2033" stroke-width="1.1"/></g>
+<g class="hzLf3" transform="translate(905,140)"><ellipse cx="0" cy="0" rx="4" ry="8" fill="#C2A369" stroke="#0E2033" stroke-width="1.3" transform="rotate(30)"/><line x1="-2" y1="4" x2="3" y2="-6" stroke="#0E2033" stroke-width="1.1"/></g>
+<g class="hzLf4" transform="translate(1010,255)"><ellipse cx="0" cy="0" rx="4" ry="8" fill="#2C8C7D" stroke="#0E2033" stroke-width="1.3" transform="rotate(30)"/><line x1="-2" y1="4" x2="3" y2="-6" stroke="#0E2033" stroke-width="1.1"/></g>
+<g class="hzLf5" transform="translate(590,85)"><ellipse cx="0" cy="0" rx="4" ry="8" fill="#C2A369" stroke="#0E2033" stroke-width="1.3" transform="rotate(30)"/><line x1="-2" y1="4" x2="3" y2="-6" stroke="#0E2033" stroke-width="1.1"/></g>
+
+<!-- birds -->
+<g stroke="#0E2033" stroke-width="2.4" fill="none" stroke-linecap="round">
+  <path class="hzW1" d="M808 118 q7 -8 14 0"/><path class="hzW2" d="M830 130 q6 -7 12 0"/><path class="hzW3" d="M862 104 q6 -7 12 0"/>
+</g>
+
+<!-- clouds -->
+<g>
+  <path class="hzC1" d="M60 302 a42 42 0 0 1 84 0 a55 55 0 0 1 104 0 a40 40 0 0 1 76 0 a26 26 0 0 1 44 0 Z" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <path class="hzC2" d="M470 322 a38 38 0 0 1 76 0 a52 52 0 0 1 98 0 a36 36 0 0 1 68 0 a24 24 0 0 1 40 0 Z" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <path class="hzC3" d="M1030 300 a36 36 0 0 1 72 0 a48 48 0 0 1 92 0 a34 34 0 0 1 64 0 a22 22 0 0 1 38 0 Z" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+</g>
+
+<!-- BACK HILL -->
+<path d="M0 340 C240 312 480 340 760 324 C1000 310 1240 332 1440 314 L1440 520 L0 520 Z" fill="#F2EDE3"/>
+<path d="M0 340 C240 312 480 340 760 324 C1000 310 1240 332 1440 314" fill="none" stroke="#0E2033" stroke-width="2"/>
+
+<!-- houses left -->
+<g>
+  <rect x="252" y="300" width="38" height="30" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <path d="M248 300 L271 282 L294 300 Z" fill="#1F6B60" stroke="#0E2033" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="265" y="312" width="11" height="18" rx="5" fill="#C2A369" stroke="#0E2033" stroke-width="1.5"/>
+  <rect x="320" y="304" width="34" height="26" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <path d="M316 304 L337 288 L358 304 Z" fill="#2C8C7D" stroke="#0E2033" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="330" y="312" width="8" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/>
+</g>
+
+<!-- city cluster -->
+<g>
+  <rect x="598" y="214" width="56" height="116" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <rect x="606" y="224" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="606" y="239" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="606" y="254" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="606" y="269" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="606" y="284" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="606" y="299" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="619" y="224" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="619" y="239" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="619" y="254" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="619" y="269" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="619" y="284" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="619" y="299" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="632" y="224" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="632" y="239" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="632" y="254" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="632" y="269" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="632" y="284" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="632" y="299" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/>
+  <rect x="654" y="258" width="46" height="72" fill="#F7F4EF" stroke="#0E2033" stroke-width="2"/>
+  <rect x="661" y="266" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="661" y="281" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="661" y="296" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="661" y="311" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="675" y="266" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="675" y="281" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="675" y="296" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="675" y="311" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="689" y="266" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="689" y="281" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="689" y="296" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="689" y="311" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/>
+  <rect x="540" y="266" width="58" height="64" fill="#F7F4EF" stroke="#0E2033" stroke-width="2"/>
+  <rect x="548" y="276" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="548" y="293" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="564" y="276" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="564" y="293" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="580" y="276" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="580" y="293" width="7" height="9" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/>
+  <rect x="560" y="312" width="14" height="18" rx="2" fill="#2C8C7D" stroke="#0E2033" stroke-width="1.5"/>
+</g>
+
+<!-- clinic right with gold cross -->
+<g>
+  <rect x="1120" y="266" width="118" height="66" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <rect x="1156" y="248" width="46" height="18" fill="#F7F4EF" stroke="#0E2033" stroke-width="2"/>
+  
+  <g stroke="#0E2033" stroke-width="1.5">
+    <rect x="1175" y="250" width="8" height="14" fill="#C2A369"/>
+    <rect x="1172" y="253" width="14" height="8" fill="#C2A369"/>
   </g>
+  <rect x="1130" y="278" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1130" y="297" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1148" y="278" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1148" y="297" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1166" y="278" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1166" y="297" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1184" y="278" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/><rect x="1184" y="297" width="9" height="11" rx="1.5" fill="#DCEBE7" stroke="#0E2033" stroke-width="1"/>
+  
+  <rect x="1206" y="286" width="20" height="46" rx="3" fill="#2C8C7D" stroke="#0E2033" stroke-width="1.5"/>
+</g>
 
-  <!-- scalloped clouds -->
-  <g fill="#FDFBF7">
-    <path class="hzC1" d="M90 70 a14 14 0 0 1 28 0 a12 12 0 0 1 24 0 a10 10 0 0 1 20 0 h-72 Z"/>
-    <path class="hzC2" d="M250 42 a10 10 0 0 1 20 0 a9 9 0 0 1 18 0 a8 8 0 0 1 16 0 h-54 Z"/>
+<!-- trees back -->
+<line x1="180" y1="338" x2="180" y2="320" stroke="#0E2033" stroke-width="2.5"/><circle cx="180" cy="314" r="16" fill="#2C8C7D" stroke="#0E2033" stroke-width="2"/>
+<line x1="425" y1="334" x2="425" y2="314" stroke="#0E2033" stroke-width="2.5"/><ellipse cx="425" cy="308" rx="12" ry="20" fill="#5BC0AF" stroke="#0E2033" stroke-width="2"/>
+<line x1="516" y1="334" x2="516" y2="320" stroke="#0E2033" stroke-width="2.5"/><circle cx="516" cy="314" r="12" fill="#C2A369" stroke="#0E2033" stroke-width="2"/>
+
+
+<line x1="985" y1="324" x2="985" y2="306" stroke="#0E2033" stroke-width="2.5"/><ellipse cx="985" cy="300" rx="11" ry="18" fill="#5BC0AF" stroke="#0E2033" stroke-width="2"/>
+<line x1="1085" y1="320" x2="1085" y2="305" stroke="#0E2033" stroke-width="2.5"/><circle cx="1085" cy="299" r="13" fill="#2C8C7D" stroke="#0E2033" stroke-width="2"/>
+<line x1="1360" y1="318" x2="1360" y2="312" stroke="#0E2033" stroke-width="2.5"/><path d="M1360 272 L1373.0 313 H1347.0 Z" fill="#1F6B60" stroke="#0E2033" stroke-width="2" stroke-linejoin="round"/>
+
+<!-- MID HILL -->
+<path d="M0 420 C300 396 620 430 900 410 C1120 395 1300 410 1440 392 L1440 520 L0 520 Z" fill="#E3EDE6"/>
+<path d="M0 420 C300 396 620 430 900 410 C1120 395 1300 410 1440 392" fill="none" stroke="#0E2033" stroke-width="2"/>
+<line x1="118" y1="432" x2="118" y2="413" stroke="#0E2033" stroke-width="2.5"/><circle cx="118" cy="407" r="17" fill="#1F6B60" stroke="#0E2033" stroke-width="2"/>
+<line x1="1250" y1="404" x2="1250" y2="382" stroke="#0E2033" stroke-width="2.5"/><ellipse cx="1250" cy="376" rx="13" ry="22" fill="#2C8C7D" stroke="#0E2033" stroke-width="2"/>
+<line x1="1398" y1="398" x2="1398" y2="384" stroke="#0E2033" stroke-width="2.5"/><circle cx="1398" cy="378" r="12" fill="#C2A369" stroke="#0E2033" stroke-width="2"/>
+
+<!-- path -->
+<path class="hzDraw" d="M40 470 C360 496 620 420 760 428 C980 440 1200 398 1410 404" fill="none" stroke="#0E2033" stroke-width="17" stroke-linecap="round"/>
+<path class="hzDraw" d="M40 470 C360 496 620 420 760 428 C980 440 1200 398 1410 404" fill="none" stroke="#FDFBF7" stroke-width="12" stroke-linecap="round"/>
+<circle class="hzTrav" r="4.5" fill="#C2A369" stroke="#0E2033" stroke-width="1.5"/>
+
+<!-- FRONT HILL -->
+<path d="M0 480 C320 458 640 484 1000 464 C1200 453 1340 464 1440 452 L1440 520 L0 520 Z" fill="#C2DCD2"/>
+<path d="M0 480 C320 458 640 484 1000 464 C1200 453 1340 464 1440 452" fill="none" stroke="#0E2033" stroke-width="2"/>
+
+<!-- bushes front -->
+<g>
+  <path d="M330 482 a20 20 0 0 1 40 0 Z" fill="#1F6B60" stroke="#0E2033" stroke-width="2"/>
+  <path d="M360 484 a14 14 0 0 1 28 0 Z" fill="#2C8C7D" stroke="#0E2033" stroke-width="2"/>
+  <circle cx="343" cy="472" r="2.2" fill="#5BC0AF"/><circle cx="357" cy="468" r="2.2" fill="#5BC0AF"/><circle cx="372" cy="476" r="2.2" fill="#5BC0AF"/>
+</g>
+<g>
+  <path d="M1060 462 a17 17 0 0 1 34 0 Z" fill="#2C8C7D" stroke="#0E2033" stroke-width="2"/>
+  <circle cx="1070" cy="452" r="2" fill="#FDFBF7"/><circle cx="1082" cy="450" r="2" fill="#FDFBF7"/>
+</g>
+
+<!-- lollipop flowers -->
+<g>
+  <line x1="946" y1="436" x2="946" y2="414" stroke="#0E2033" stroke-width="2.3"/><circle cx="946" cy="408" r="7" fill="#C2A369" stroke="#0E2033" stroke-width="1.6"/><circle cx="946" cy="408" r="2.6" fill="#0E2033"/>
+  <line x1="963" y1="438" x2="963" y2="421" stroke="#0E2033" stroke-width="2.3"/><circle cx="963" cy="416" r="5" fill="#FDFBF7" stroke="#0E2033" stroke-width="1.6"/><circle cx="963" cy="416" r="2" fill="#C2A369"/>
+</g>
+
+<!-- FIGURES shifted right --><g transform="translate(70,0)"><!-- DOCTOR -->
+<g class="hzWalk">
+  <ellipse cx="700" cy="428" rx="22" ry="4" fill="#0E2033" opacity=".12"/>
+  <rect x="688" y="390" width="8" height="32" rx="3" fill="#16304A" stroke="#0E2033" stroke-width="1.3"/>
+  <rect x="704" y="390" width="8" height="30" rx="3" fill="#16304A" stroke="#0E2033" stroke-width="1.3"/>
+  <rect x="684" y="420" width="14" height="6" rx="3" fill="#0E2033"/>
+  <rect x="701" y="418" width="14" height="6" rx="3" fill="#0E2033"/>
+  <path d="M700 322 C712 322 719 330 720 346 L723 390 Q723 396 716 396 L684 396 Q677 396 677 390 L680 346 C681 330 688 322 700 322 Z" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <line x1="700" y1="342" x2="700" y2="394" stroke="#0E2033" stroke-width="1.3"/>
+  <path d="M693 324 L700 340 L707 324 Z" fill="#2C8C7D" stroke="#0E2033" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M683 344 C679 356 678 364 679 371" fill="none" stroke="#0E2033" stroke-width="9" stroke-linecap="round"/>
+  <path d="M683 344 C679 356 678 364 679 371" fill="none" stroke="#FDFBF7" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="679" cy="374" r="3.4" fill="#E6C79C" stroke="#0E2033" stroke-width="1.4"/>
+  <g>
+    <path d="M717 344 C722 356 724 364 724 372" fill="none" stroke="#0E2033" stroke-width="9" stroke-linecap="round"/>
+    <path d="M717 344 C722 356 724 364 724 372" fill="none" stroke="#FDFBF7" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="724" cy="375" r="3.4" fill="#E6C79C" stroke="#0E2033" stroke-width="1.4"/>
+    <rect x="717" y="379" width="17" height="13" rx="3" fill="#C2A369" stroke="#0E2033" stroke-width="1.8"/>
+    <rect x="723.5" y="382" width="4" height="7" fill="#FDFBF7"/>
+    <rect x="722" y="383.5" width="7" height="4" fill="#FDFBF7"/>
   </g>
+  <circle cx="700" cy="306" r="13" fill="#E6C79C" stroke="#0E2033" stroke-width="2"/>
+  <path d="M687 304 a13 13 0 0 1 26 0 q-6.5 -7 -13 -7 t-13 7 Z" fill="#0E2033"/>
+  <circle cx="696" cy="307" r="1.5" fill="#0E2033"/><circle cx="705" cy="307" r="1.5" fill="#0E2033"/>
+  <path d="M697 313 q3 2.6 6 0" fill="none" stroke="#0E2033" stroke-width="1.4" stroke-linecap="round"/>
+</g>
 
-  <!-- hills -->
-  <path d="M0 268 C120 232 260 268 400 240 C480 226 530 236 560 226 L560 440 L0 440 Z" fill="#A8D5CC"/>
-  <g fill="#FDFBF7" opacity=".55">
-    <circle cx="60" cy="280" r="4"/><circle cx="110" cy="268" r="4"/><circle cx="165" cy="278" r="4"/><circle cx="220" cy="262" r="4"/><circle cx="275" cy="270" r="4"/><circle cx="330" cy="256" r="4"/><circle cx="385" cy="258" r="4"/><circle cx="440" cy="246" r="4"/><circle cx="495" cy="248" r="4"/>
+<!-- PATIENT -->
+<g class="hzWalk2">
+  <ellipse cx="752" cy="424" rx="20" ry="4" fill="#0E2033" opacity=".12"/>
+  <rect x="741" y="386" width="8" height="30" rx="3" fill="#1F6B60" stroke="#0E2033" stroke-width="1.3"/>
+  <rect x="756" y="386" width="8" height="28" rx="3" fill="#1F6B60" stroke="#0E2033" stroke-width="1.3"/>
+  <rect x="737" y="414" width="14" height="6" rx="3" fill="#0E2033"/>
+  <rect x="754" y="412" width="14" height="6" rx="3" fill="#0E2033"/>
+  <path d="M752 318 C763 318 769 327 770 342 L772 384 Q772 390 766 390 L738 390 Q732 390 732 384 L734 342 C735 327 741 318 752 318 Z" fill="#C2A369" stroke="#0E2033" stroke-width="2"/>
+  <path d="M743 322 Q752 329 761 322" fill="none" stroke="#2C8C7D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M739 340 C735 350 734 360 735 368" fill="none" stroke="#0E2033" stroke-width="9" stroke-linecap="round"/>
+  <path d="M739 340 C735 350 734 360 735 368" fill="none" stroke="#C2A369" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="735" cy="371" r="3.4" fill="#E6C79C" stroke="#0E2033" stroke-width="1.4"/>
+  <g class="hzWave">
+    <path d="M765 340 C772 332 776 324 778 317" fill="none" stroke="#0E2033" stroke-width="9" stroke-linecap="round"/>
+    <path d="M765 340 C772 332 776 324 778 317" fill="none" stroke="#C2A369" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="779" cy="314" r="3.6" fill="#E6C79C" stroke="#0E2033" stroke-width="1.4"/>
   </g>
+  <circle cx="752" cy="302" r="12.5" fill="#E6C79C" stroke="#0E2033" stroke-width="2"/>
+  <path d="M740 300 a12.5 12.5 0 0 1 25 0 q-6 -7 -12.5 -7 t-12.5 7 Z" fill="#3A2E22"/>
+  <circle cx="763" cy="291" r="5" fill="#3A2E22" stroke="#0E2033" stroke-width="1.2"/>
+  <circle cx="748" cy="303" r="1.5" fill="#0E2033"/><circle cx="757" cy="303" r="1.5" fill="#0E2033"/>
+  <path d="M749 309 q3 2.6 6 0" fill="none" stroke="#0E2033" stroke-width="1.4" stroke-linecap="round"/>
+</g>
 
-  <!-- stylized clinic village on back hill -->
-  <g id="village">
-    <rect x="452" y="196" width="46" height="44" rx="3" fill="#FDFBF7"/>
-    <path d="M448 200 L475 178 L502 200 Z" fill="#1F6B60"/>
-    <rect x="465" y="216" width="9" height="24" rx="4.5" fill="#2C8C7D"/>
-    <rect x="481" y="214" width="8" height="10" rx="4" fill="#C2A369"/>
-    <rect x="459" y="214" width="8" height="10" rx="4" fill="#C2A369"/>
-    <line x1="475" y1="178" x2="475" y2="164" stroke="#0E2033" stroke-width="2.5"/>
-    <path d="M475 164 h14 l-4 5 4 5 h-14 Z" fill="#C2A369"/>
-  </g>
-
-  <path d="M0 316 C140 284 300 322 560 282 L560 440 L0 440 Z" fill="#2C8C7D"/>
-  <path d="M0 326 C140 294 300 332 560 292" fill="none" stroke="#5BC0AF" stroke-width="3" stroke-dasharray="1 14" stroke-linecap="round"/>
-
-  <path d="M0 376 C150 344 300 372 560 330 L560 440 L0 440 Z" fill="#1F6B60"/>
-
-  <!-- path + dot -->
-  <path class="hzDraw" d="M30 352 C180 380 300 250 530 276" fill="none" stroke="#FDFBF7" stroke-width="10" stroke-linecap="round"/>
-  <circle class="hzTrav" r="6" fill="#C2A369"/>
-
-  <!-- MB tall triangle tree left -->
-  <g id="treeL" class="hzT1">
-    <rect x="84" y="296" width="6" height="44" fill="#0E2033"/>
-    <path d="M87 180 L113 250 H61 Z" fill="#5BC0AF"/>
-    <path d="M87 216 L117 292 H57 Z" fill="#2C8C7D"/>
-  </g>
-
-  <!-- ball-stack tree right -->
-  <g id="treeR" class="hzT2">
-    <rect x="496" y="268" width="5" height="26" fill="#0E2033"/>
-    <circle cx="498" cy="262" r="15" fill="#5BC0AF"/>
-    <circle cx="498" cy="240" r="11" fill="#2C8C7D"/>
-    <circle cx="498" cy="223" r="7" fill="#5BC0AF"/>
-    <circle cx="498" cy="211" r="4" fill="#C2A369"/>
-  </g>
-
-  <!-- lollipop flowers -->
-  <g id="flowers" class="hzFl">
-    <g><line x1="346" y1="396" x2="346" y2="372" stroke="#0E2033" stroke-width="2.5"/><circle cx="346" cy="366" r="8" fill="#C2A369"/><circle cx="346" cy="366" r="3.5" fill="#0E2033"/></g>
-    <g><line x1="366" y1="400" x2="366" y2="380" stroke="#0E2033" stroke-width="2.5"/><circle cx="366" cy="374" r="6" fill="#FDFBF7"/><circle cx="366" cy="374" r="2.5" fill="#C2A369"/></g>
-    <g><line x1="326" y1="398" x2="326" y2="382" stroke="#0E2033" stroke-width="2.5"/><circle cx="326" cy="377" r="5" fill="#5BC0AF"/><circle cx="326" cy="377" r="2" fill="#0E2033"/></g>
-  </g>
-
-  <!-- bushes -->
-  <g fill="#17564D">
-    <path d="M176 400 a22 22 0 0 1 44 0 Z"/>
-    <path d="M208 402 a16 16 0 0 1 32 0 Z"/>
-  </g>
-  <g fill="#5BC0AF"><circle cx="190" cy="390" r="2.5"/><circle cx="206" cy="386" r="2.5"/><circle cx="222" cy="394" r="2.5"/></g>
-
-  <!-- FIGURES: Mary Blair doctor + patient walking -->
-  <g id="pair" class="hzWalk">
-    <ellipse cx="243" cy="330" rx="20" ry="4" fill="#0E2033" opacity=".14"/>
-    <path d="M241 252 C249 252 255 262 258 300 C259 306 255 308 250 308 L232 308 C227 308 223 306 224 300 C227 262 233 252 241 252 Z" fill="#FDFBF7"/>
-    <rect x="229" y="306" width="7" height="18" rx="3.5" fill="#0E2033"/>
-    <rect x="245" y="306" width="7" height="16" rx="3.5" fill="#0E2033"/>
-    <circle cx="241" cy="240" r="11" fill="#C2A369"/>
-    <path d="M230 238 a11 11 0 0 1 22 0 q-5.5-6-11-6 t-11 6 Z" fill="#0E2033"/>
-    <circle cx="245" cy="241" r="1.6" fill="#0E2033"/>
-    <path d="M236 266 l-6 18" stroke="#C2A369" stroke-width="5" stroke-linecap="round"/>
-    <ellipse cx="289" cy="322" rx="19" ry="4" fill="#0E2033" opacity=".14"/>
-    <path d="M287 240 C296 240 302 252 305 292 C306 298 302 300 297 300 L277 300 C272 300 268 298 269 292 C272 252 278 240 287 240 Z" fill="#2C8C7D"/>
-    <path d="M287 243 l-3.5 7 h7 Z" fill="#FDFBF7"/>
-    <rect x="275" y="298" width="7" height="18" rx="3.5" fill="#0E2033"/>
-    <rect x="291" y="298" width="7" height="16" rx="3.5" fill="#0E2033"/>
-    <circle cx="287" cy="228" r="11" fill="#C2A369"/>
-    <path d="M276 226 a11 11 0 0 1 22 0 q-5.5-6-11-6 t-11 6 Z" fill="#16304A"/>
-    <circle cx="291" cy="229" r="1.6" fill="#0E2033"/>
-    <g class="hzArmB"><path d="M287 252 l12 24" stroke="#2C8C7D" stroke-width="5" stroke-linecap="round"/><rect x="294" y="274" width="13" height="10" rx="2.5" fill="#C2A369"/><rect x="299" y="277" width="3" height="4" rx="1" fill="#FDFBF7"/></g>
-  </g>
-
-  <!-- birds -->
-  <g class="hzB" stroke="#0E2033" stroke-width="2.6" fill="none" stroke-linecap="round">
-    <path class="hzW1" d="M128 104 q7 -8 14 0"/><path class="hzW2" d="M148 116 q6 -7 12 0"/><path class="hzW3" d="M186 88 q6 -7 12 0"/>
-  </g>
-    </svg></div>
+<!-- DOG -->
+<g class="hzWalk">
+  <ellipse cx="801" cy="428" rx="15" ry="3" fill="#0E2033" opacity=".12"/>
+  <g class="hzTail"><path d="M787 412 q-7 -4 -8 -11" fill="none" stroke="#0E2033" stroke-width="2.6" stroke-linecap="round"/></g>
+  <ellipse cx="800" cy="415" rx="14" ry="9" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <line x1="792" y1="423" x2="792" y2="428" stroke="#0E2033" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="798" y1="424" x2="798" y2="429" stroke="#0E2033" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="805" y1="424" x2="805" y2="429" stroke="#0E2033" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="810" y1="422" x2="811" y2="427" stroke="#0E2033" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="815" cy="404" r="7.5" fill="#FDFBF7" stroke="#0E2033" stroke-width="2"/>
+  <path d="M812 397 l4 -7 l4 6 Z" fill="#0E2033"/>
+  <circle cx="817" cy="403" r="1.3" fill="#0E2033"/>
+  <circle cx="821.5" cy="406" r="1.6" fill="#0E2033"/>
+  <path d="M806 409 l4 4" stroke="#C2A369" stroke-width="3" stroke-linecap="round"/>
+</g>
+</g></svg></div>
   <div class="scrim" aria-hidden="true"></div>
   <div class="copy">
     <div class="eyebrow">A Physician-Led Healthcare Enterprise</div>
