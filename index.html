@@ -327,12 +327,12 @@
     "Atlantic Spine Center": "https://www.atlanticspinecenter.com"
   };
   const PROVIDERS = [
-    {name:"Kaixuan Liu, MD, PhD", spec:"Pain Management · Endoscopic Spine Surgery", practice:"Atlantic Spine Center", locs:["New Jersey","New York","Florida"]},
-    {name:"Aaron Smith, DO, FACOS", spec:"Neurosurgery", practice:"Atlantic Spine Center", locs:["Florida"]},
-    {name:"Praveen Kadimcherla, MD", spec:"Spine Surgery", practice:"Atlantic Spine Center", locs:["New Jersey"]},
-    {name:"Fabien Bitan, MD", spec:"Spine Surgery", practice:"Atlantic Spine Center", locs:["New York","New Jersey"]},
-    {name:"Kaliq Chang, MD", spec:"Pain Management", practice:"Atlantic Spine Center", locs:["New Jersey","New York"]},
-    {name:"Jason Arora, DO", spec:"Pain Management", practice:"Atlantic Spine Center", locs:["New Jersey","New York"]}
+    {name:"Kaixuan Liu, MD, PhD", spec:"Pain Management · Endoscopic Spine Surgery", practice:"Atlantic Spine Center", locs:["New Jersey","New York","Florida"], url:"https://www.atlanticspinecenter.com/about/kaixuan-liu/"},
+    {name:"Aaron Smith, DO, FACOS", spec:"Neurosurgery", practice:"Atlantic Spine Center", locs:["Florida"], url:"https://www.atlanticspinecenter.com/about/aaron-smith/"},
+    {name:"Praveen Kadimcherla, MD", spec:"Spine Surgery", practice:"Atlantic Spine Center", locs:["New Jersey"], url:"https://www.atlanticspinecenter.com/about/praveen-kadimcherla/"},
+    {name:"Fabien Bitan, MD", spec:"Spine Surgery", practice:"Atlantic Spine Center", locs:["New York","New Jersey"], url:"https://www.atlanticspinecenter.com/about/fabien-bitan/"},
+    {name:"Kaliq Chang, MD", spec:"Pain Management", practice:"Atlantic Spine Center", locs:["New Jersey","New York"], url:"https://www.atlanticspinecenter.com/about/kaliq-chang/"},
+    {name:"Jason Arora, DO", spec:"Pain Management", practice:"Atlantic Spine Center", locs:["New Jersey","New York"], url:"https://www.atlanticspinecenter.com/about/jason-arora/"}
   ];
   const fcGrid = document.getElementById('fcGrid');
   const fcEmpty = document.getElementById('fcEmpty');
@@ -352,7 +352,7 @@
     fcGrid.innerHTML = shown.map((p, i) => `
       <div class="fc-card" style="animation-delay:${i * 60}ms">
         <div class="top"><div class="dr">${p.name}</div>
-        <a class="book" href="${PRACTICE_LINKS[p.practice] || '#'}" target="_blank" rel="noopener">Book</a></div>
+        <a class="book" href="${p.url || PRACTICE_LINKS[p.practice] || '#'}" target="_blank" rel="noopener">Book</a></div>
         <div class="sp">${p.spec}</div>
         <div class="pr">${p.practice} · <span class="locs">${p.locs.join(" | ")}</span></div>
       </div>`).join("");
