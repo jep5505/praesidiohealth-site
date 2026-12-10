@@ -163,7 +163,7 @@
 </nav>
 
 <header class="hero">
-  <div class="scene" aria-hidden="true"><div class="ken"><img src="https://praesidio-hero-art.lovable.app/__l5e/assets-v1/342ff826-979f-4c65-ade7-632fb9003e15/golden_hills_path_midcentury_v3.png" alt="" fetchpriority="high" decoding="async"><svg class="ov" viewBox="0 0 1904 816" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+  <div class="scene" aria-hidden="true"><div class="ken"><img src="https://praesidio-hero-art.lovable.app/__l5e/assets-v1/ca5b6065-e46a-4617-8e46-0b73b45f0cf3/golden_hills_path_midcentury_v4.png" alt="" fetchpriority="high" decoding="async"><svg class="ov" viewBox="0 0 1904 816" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <radialGradient id="ovSun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#E9D5A8" stop-opacity=".55"/><stop offset=".6" stop-color="#E9D5A8" stop-opacity=".2"/><stop offset="1" stop-color="#E9D5A8" stop-opacity="0"/></radialGradient>
 <filter id="ovB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
@@ -187,6 +187,14 @@
 .ovT3{animation:ovTwk 4s ease-in-out -2.7s infinite;transform-box:fill-box;transform-origin:50% 50%}
 .ovS1{offset-path:path('M240 640 C420 540 640 470 880 380 C1040 320 1160 290 1260 250');animation:ovSeed 22s linear infinite}
 .ovS2{offset-path:path('M90 560 C260 500 430 430 640 370 C800 325 920 300 1020 270');animation:ovSeed 28s linear -11s infinite}
+@keyframes ovFly{0%{opacity:0;offset-distance:0%}6%{opacity:1}90%{opacity:1}100%{opacity:0;offset-distance:100%}}
+@keyframes ovFlapU{from{transform:scaleY(1)}to{transform:scaleY(.25)}}
+@keyframes ovFlapD{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.ovF1{offset-path:path('M700 260 C950 190 1250 160 1520 200');offset-rotate:auto;animation:ovFly 26s linear infinite}
+.ovF2{offset-path:path('M640 330 C900 255 1150 235 1430 275');offset-rotate:auto;animation:ovFly 34s linear -14s infinite}
+.ovF3{offset-path:path('M780 185 C1000 135 1240 122 1480 152');offset-rotate:auto;animation:ovFly 30s linear -22s infinite}
+.wU{animation:ovFlapU .42s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.wD{animation:ovFlapD .42s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0%}
 </style>
 <circle class="ovGlow" cx="1642" cy="170" r="200" fill="url(#ovSun)"/>
 <g fill="#FDFBF7" filter="url(#ovB)">
@@ -202,7 +210,22 @@
 <g class="ovS2" opacity="0"><g stroke="#FDFBF7" stroke-width="1"><line x1="0" y1="0" x2="-4" y2="-4"/><line x1="0" y1="0" x2="0" y2="-5.5"/><line x1="0" y1="0" x2="4" y2="-4"/></g><circle r="1.2" fill="#C2A369"/><line x1="0" y1="0" x2="1.4" y2="5" stroke="#C2A369" stroke-width=".9"/></g>
 <g><circle class="ovP1" cx="1287" cy="510" r="5" stroke="#C2A369" stroke-width="1.4" fill="none"/><circle cx="1287" cy="510" r="2.6" fill="#C2A369" opacity=".85"/></g>
 <g><circle class="ovP2" cx="1542" cy="376" r="5" stroke="#C2A369" stroke-width="1.4" fill="none"/><circle cx="1542" cy="376" r="2.6" fill="#C2A369" opacity=".85"/></g>
-<g class="ovTrav" opacity="0"><circle r="9" fill="#C2A369" opacity=".45" filter="url(#ovB2)"/><circle r="5" fill="#C2A369" stroke="#FDFBF7" stroke-width="1.4"/></g>
+<g class="ovF1" opacity="0"><g fill="#2F6F80">
+<g class="wU"><path d="M-2 0 C4 -11 13 -17 23 -18 C16 -9 8 -3 2 1 Z"/></g>
+<path d="M-16 1 C-8 -3 4 -4 12 -1 C4 3 -6 5 -12 5 Z"/>
+<path d="M-14 2 L-24 -3 L-19 4 L-26 7 L-15 6 Z"/>
+<g class="wD"><path d="M-2 1 C2 8 9 13 19 14 C12 6 5 2 1 0 Z" opacity=".92"/></g>
+</g></g><g class="ovF2" opacity="0"><g transform="scale(.72)"><g fill="#2F6F80">
+<g class="wU"><path d="M-2 0 C4 -11 13 -17 23 -18 C16 -9 8 -3 2 1 Z"/></g>
+<path d="M-16 1 C-8 -3 4 -4 12 -1 C4 3 -6 5 -12 5 Z"/>
+<path d="M-14 2 L-24 -3 L-19 4 L-26 7 L-15 6 Z"/>
+<g class="wD"><path d="M-2 1 C2 8 9 13 19 14 C12 6 5 2 1 0 Z" opacity=".92"/></g>
+</g></g></g><g class="ovF3" opacity="0"><g transform="scale(.58)"><g fill="#2F6F80">
+<g class="wU"><path d="M-2 0 C4 -11 13 -17 23 -18 C16 -9 8 -3 2 1 Z"/></g>
+<path d="M-16 1 C-8 -3 4 -4 12 -1 C4 3 -6 5 -12 5 Z"/>
+<path d="M-14 2 L-24 -3 L-19 4 L-26 7 L-15 6 Z"/>
+<g class="wD"><path d="M-2 1 C2 8 9 13 19 14 C12 6 5 2 1 0 Z" opacity=".92"/></g>
+</g></g></g><g class="ovTrav" opacity="0"><circle r="9" fill="#C2A369" opacity=".45" filter="url(#ovB2)"/><circle r="5" fill="#C2A369" stroke="#FDFBF7" stroke-width="1.4"/></g>
 </svg></div></div>
   <div class="scrim" aria-hidden="true"></div>
   <div class="copy">
